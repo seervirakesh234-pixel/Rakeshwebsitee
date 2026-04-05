@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rakesh Choudhary | CA Article & AI Innovator</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Space+Grotesk:wght@500;700&display=swap');
+        
+        :root { scroll-behavior: smooth; }
+        body { font-family: 'Inter', sans-serif; background-color: #f8fafc; }
+        h1, h2, h3, .brand-font { font-family: 'Space Grotesk', sans-serif; }
+        
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        /* Enhanced UI: Subtle Glow on Hover */
+        .glass-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px -10px rgba(30, 64, 175, 0.15);
+            border-color: rgba(30, 64, 175, 0.3);
+        }
+
+        .ai-gradient { background: linear-gradient(135deg, #1e40af 0%, #7c3aed 100%); }
+        
+        .skill-badge {
+            transition: all 0.3s ease;
+            border: 1px solid rgba(30, 64, 175, 0.1);
+        }
+        .skill-badge:hover {
+            background: #1e40af;
+            color: white;
+            transform: scale(1.05);
+        }
+
+        @keyframes blob {
+            0% { transform: translate(-50%, -50%) scale(1); }
+            33% { transform: translate(-50%, -50%) scale(1.1); }
+            66% { transform: translate(-50%, -50%) scale(0.9); }
+            100% { transform: translate(-50%, -50%) scale(1); }
+        }
+        .animate-blob { animation: blob 7s infinite alternate; }
+    </style>
+</head>
+<body class="text-slate-900">
+
+    <a href="mailto:seervirakesh98@outlook.com" class="fixed bottom-6 right-6 z-[60] flex items-center gap-3 bg-slate-900 text-white px-5 py-3 rounded-full shadow-2xl hover:bg-blue-600 transition-all duration-300 hover:scale-105 active:scale-95 group">
+        <i class="fas fa-envelope text-lg"></i>
+        <span class="font-bold text-sm uppercase tracking-wider">Contact</span>
+    </a>
+
+    <nav class="fixed w-full z-50 bg-white/70 backdrop-blur-md border-b border-slate-200">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold tracking-tighter text-blue-900">RC<span class="text-blue-500">_</span></div>
+            <div class="hidden md:flex space-x-8 text-sm font-semibold uppercase tracking-wider">
+                <a href="#about" class="hover:text-blue-600 transition">About</a>
+                <a href="#expertise" class="hover:text-blue-600 transition">Expertise</a>
+                <a href="#tools" class="hover:text-blue-600 transition">AI Tools</a>
+                <a href="#skills" class="hover:text-blue-600 transition">Skills</a>
+                <a href="#contact" class="hover:text-blue-600 transition">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="relative pt-40 pb-24 px-6 overflow-hidden">
+        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full h-full -z-10 opacity-10">
+            <div class="absolute top-10 left-10 w-72 h-72 bg-blue-400 rounded-full mix-blend-multiply filter blur-3xl animate-blob"></div>
+            <div class="absolute top-0 right-10 w-72 h-72 bg-purple-400 rounded-full mix-blend-multiply filter blur-3xl animate-blob" style="animation-delay: 2s;"></div>
+        </div>
+
+        <div class="max-w-5xl mx-auto text-center">
+            <div class="inline-block px-4 py-1.5 mb-8 text-sm font-bold tracking-widest text-blue-700 bg-blue-50 rounded-full border border-blue-100">
+                CHARTERED ACCOUNTANT ARTICLE
+            </div>
+
+            <h1 class="text-5xl md:text-8xl font-bold mb-8 tracking-tight text-slate-900 leading-[1.1]">
+                Precision meets <br> <span class="text-transparent bg-clip-text ai-gradient italic">Intelligence.</span>
+            </h1>
+            <p class="text-xl text-slate-600 mb-10 max-w-2xl mx-auto leading-relaxed">
+                I am Rakesh Choudhary. I blend rigorous auditing standards with 
+                AI-driven automation to redefine financial accuracy and efficiency.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#tools" class="px-8 py-4 bg-blue-600 text-white rounded-xl font-bold hover:shadow-lg hover:bg-blue-700 transition-all active:scale-95">
+                    View My Work
+                </a>
+                <a href="https://linkedin.com/in/seervi-rakesh-960b2b335" target="_blank" class="px-8 py-4 bg-white border border-slate-200 text-slate-900 rounded-xl font-bold hover:bg-slate-50 transition-all">
+                    <i class="fab fa-linkedin mr-2 text-blue-600"></i>LinkedIn
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="py-24 bg-slate-900 text-white relative">
+        <div class="max-w-4xl mx-auto px-6">
+            <h2 class="text-sm font-bold mb-4 text-blue-400 uppercase tracking-[0.2em]">Professional Journey</h2>
+            <h3 class="text-3xl md:text-4xl font-bold mb-8 leading-tight">Bridging Heritage with Innovation</h3>
+            <div class="space-y-6 text-lg leading-relaxed text-slate-300">
+                <p>
+                    I come from Hyderabad, Bhoodan Pochampally, where my journey into the world of finance began by actively engaging with my family business. This early exposure sparked a deep enthusiasm for accounting and financial systems.
+                </p>
+                <p>
+                    Pursuing Chartered Accountancy further strengthened my analytical mindset, while my growing curiosity for technology led me to explore the transformative potential of Artificial Intelligence.
+                </p>
+                <p>
+                    My vision is to revolutionize the audit profession by integrating AI-driven automation — where manual, repetitive tasks are minimized, allowing professionals to focus purely on analytical thinking and review.
+                </p>
+                <p>
+                    Under the mentorship of an <span class="text-blue-400 font-semibold">ICAI AI Hackathon Season 3 winner</span>, I am continuously learning and applying advanced automation techniques in audit and assurance. I believe this is just the beginning, with much more to explore and innovate.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 bg-white border-b border-slate-100">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                <div class="text-center group">
+                    <div class="text-4xl md:text-5xl font-bold text-blue-600 mb-2 transition-transform group-hover:scale-110">50K+</div>
+                    <p class="text-xs font-bold text-slate-400 uppercase tracking-widest">Entries Analysed</p>
+                </div>
+                <div class="text-center group">
+                    <div class="text-4xl md:text-5xl font-bold text-purple-600 mb-2 transition-transform group-hover:scale-110">12+</div>
+                    <p class="text-xs font-bold text-slate-400 uppercase tracking-widest">AI Tools Built</p>
+                </div>
+                <div class="text-center group">
+                    <div class="text-4xl md:text-5xl font-bold text-emerald-600 mb-2 transition-transform group-hover:scale-110">100%</div>
+                    <p class="text-xs font-bold text-slate-400 uppercase tracking-widest">Automation Focus</p>
+                </div>
+                <div class="text-center group">
+                    <div class="text-4xl md:text-5xl font-bold text-slate-900 mb-2 transition-transform group-hover:scale-110">24/7</div>
+                    <p class="text-xs font-bold text-slate-400 uppercase tracking-widest">Continuous Learning</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="expertise" class="py-24 px-6 bg-slate-50">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold">Core Expertise</h2>
+                <div class="h-1 w-20 ai-gradient mx-auto mt-4 rounded-full"></div>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="glass-card p-10 rounded-3xl">
+                    <div class="text-blue-600 mb-6 text-3xl"><i class="fas fa-microchip"></i></div>
+                    <h3 class="text-2xl font-bold mb-4">Audit Automation</h3>
+                    <p class="text-slate-600 leading-relaxed">Implementing AI-driven code for Ledger & Voucher verification, replacing manual verification with high-speed code-based analysis.</p>
+                </div>
+                <div class="glass-card p-10 rounded-3xl">
+                    <div class="text-purple-600 mb-6 text-3xl"><i class="fas fa-terminal"></i></div>
+                    <h3 class="text-2xl font-bold mb-4">Prompt Engineering</h3>
+                    <p class="text-slate-600 leading-relaxed">Designing advanced AI prompts to build HTML-based financial tools and automate tax compliance workflows.</p>
+                </div>
+                <div class="glass-card p-10 rounded-3xl">
+                    <div class="text-emerald-600 mb-6 text-3xl"><i class="fas fa-chart-line"></i></div>
+                    <h3 class="text-2xl font-bold mb-4">FinTech Research</h3>
+                    <p class="text-slate-600 leading-relaxed">Continuous research into emerging AI tools to enhance the effectiveness of the CA profession in a digital-first economy.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="tools" class="py-24 px-6 bg-white">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold italic">AI Tools & Projects</h2>
+                <p class="text-slate-500 mt-2">Functional applications built for modern financial auditing</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="glass-card p-8 rounded-2xl border-l-4 border-l-blue-600">
+                    <h4 class="text-xl font-bold mb-3 flex items-center gap-2">
+                        <i class="fas fa-table text-blue-600"></i> Ledger Scrutiny Tool
+                    </h4>
+                    <p class="text-slate-600 text-sm mb-4">An Excel-based automation module that utilizes code to scan thousands of ledger entries for anomalies, duplicates, and pattern mismatches.</p>
+                    <span class="text-xs font-bold text-blue-600 uppercase tracking-tighter bg-blue-50 px-2 py-1 rounded">VBA / AI-Prompted</span>
+                </div>
+                <div class="glass-card p-8 rounded-2xl border-l-4 border-l-purple-600">
+                    <h4 class="text-xl font-bold mb-3 flex items-center gap-2">
+                        <i class="fas fa-check-double text-purple-600"></i> Voucher Verification
+                    </h4>
+                    <p class="text-slate-600 text-sm mb-4">AI-assisted verification logic that cross-references voucher entries with bank statements to ensure 100% data integrity in record-keeping.</p>
+                    <span class="text-xs font-bold text-purple-600 uppercase tracking-tighter bg-purple-50 px-2 py-1 rounded">Automation Logic</span>
+                </div>
+                <div class="glass-card p-8 rounded-2xl border-l-4 border-l-emerald-600">
+                    <h4 class="text-xl font-bold mb-3 flex items-center gap-2">
+                        <i class="fas fa-code text-emerald-600"></i> HTML Financial Tools
+                    </h4>
+                    <p class="text-slate-600 text-sm mb-4">A suite of web-based calculators and compliance checkers built using strategic AI prompting to simplify complex tax computations.</p>
+                    <span class="text-xs font-bold text-emerald-600 uppercase tracking-tighter bg-emerald-50 px-2 py-1 rounded">HTML / Tailwind / AI</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="py-24 px-6 bg-slate-50">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold">Technical Arsenal</h2>
+            </div>
+            <div class="flex flex-wrap justify-center gap-4">
+                <div class="skill-badge bg-white px-6 py-3 rounded-xl font-semibold shadow-sm text-slate-700">Tally ERP</div>
+                <div class="skill-badge bg-white px-6 py-3 rounded-xl font-semibold shadow-sm text-slate-700">Excel Automation</div>
+                <div class="skill-badge bg-white px-6 py-3 rounded-xl font-semibold shadow-sm text-slate-700">Audit & SA Standards</div>
+                <div class="skill-badge bg-white px-6 py-3 rounded-xl font-semibold shadow-sm text-slate-700">Prompt Engineering</div>
+                <div class="skill-badge bg-white px-6 py-3 rounded-xl font-semibold shadow-sm text-slate-700">HTML / Tailwind</div>
+                <div class="skill-badge bg-white px-6 py-3 rounded-xl font-semibold shadow-sm text-slate-700">AI Tools in Finance</div>
+                <div class="skill-badge bg-white px-6 py-3 rounded-xl font-semibold shadow-sm text-slate-700">Data Scrutiny</div>
+                <div class="skill-badge bg-white px-6 py-3 rounded-xl font-semibold shadow-sm text-slate-700">Tax Compliance</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-24 bg-white border-t border-slate-100">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h2 class="text-4xl font-bold mb-6">Let's build the future of Finance.</h2>
+            <p class="text-slate-500 text-lg mb-12">Open to collaborations, AI-research discussions, and professional opportunities.</p>
+            <div class="inline-flex flex-col md:flex-row items-center gap-6 p-2 bg-slate-50 rounded-2xl border border-slate-100">
+                <div class="px-6 py-3 font-semibold text-slate-700">
+                    <i class="far fa-envelope mr-2 text-blue-600"></i> seervirakesh98@outlook.com
+                </div>
+                <a href="mailto:seervirakesh98@outlook.com" class="bg-slate-900 text-white px-8 py-3 rounded-xl font-bold hover:bg-blue-600 transition shadow-md">
+                    Send Email
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-12 border-t border-slate-100 text-center bg-white">
+        <p class="text-slate-400 text-sm font-medium">© 2026 Rakesh Choudhary | CA Article & AI Enthusiast</p>
+    </footer>
+
+</body>
+</html>
